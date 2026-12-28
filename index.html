@@ -4,18 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    
+    <!-- STYLESHEET -->
     <link rel="stylesheet" href="style.css">
+    <!-- JAVASCRIPT -->
+    <script src="main.js"></script>
 </head>
 <body>
-
     <!-- HEADER -->
     <header class="site-header">
         <div class="header-left">
-            <a href="index.html">Lulu Cao</a>
-        </div>
-
-        <div class="header-right">
-            <a href="about.html">About</a>
+            <a href="index.html" class="logo">
+                <img src="/Images/Logo-H.svg" alt="logo" height="50px">
+            </a>
         </div>
     </header>
 
@@ -24,7 +25,8 @@
         <p>
             Under construction.
             </br></br>
-            I'm a graphic design student with a background in illustration, currently exploring different areas of design including editorial, branding, logo design, and UI/UX. I'm interested in how visual design shapes communication, storytelling, and user experience across different media.
+            Hi, I’m Lulu, a graphic designer from Toronto. </br>
+            I use visual storytelling and strategic thinking to help brands communicate their identity and connect with their audiences.
         </p>
     </section>
 
@@ -33,10 +35,10 @@
 
         <!-- IMPERFECT MAGAZINE PROJECT -->
         <a href="imperfect.html" class="project-card">
-
+            <!-- Media Container -->
             <div class="media-container">
-                        <!-- Static Image -->
-                <img src="Images/Imperfect-Magazine-Mockup-Covers.png" 
+                <!-- Static Image -->
+                <img src="Images/Magazine_Mockup_Covers.png" 
                     alt="Project Preview"
                     class="static-image">
 
@@ -44,23 +46,114 @@
                 <img src="Images/Imperfect-Magazine-Video-Mockup.gif" 
                     alt="Animated Preview"
                     class="gif-preview">
-
             </div>
 
+            <!-- Project description -->
             <div class="project-info">
-                <h2>Imperfect Magazine</h2>
-                <p>A conceptual magazine that focuses on the beauty of imperfections found in hand-drawn typography. It explores how irregularities
-                in type becomes their defining characteristics, and celebrates design processes where imperfection is not erased but is intentionally preserved.</p>
+                <div>
+                    <h2>Imperfect Magazine</h2>
+                    <p>A conceptual magazine that focuses on the beauty of imperfections found in hand-drawn typography. It explores how irregularities
+                    in type becomes their defining characteristics, and celebrates design processes where imperfection is not erased but is intentionally preserved.</p>
+                </div>
+                <!-- TAGS -->
+                <div class="tags-grid">
+                    <div class="tags">editorial</div>
+                </div>
+            </div>
+        </a>
+
+        <!-- SPROUT ABOUT -->
+        <a href="/sproutabout.html" class="project-card">
+            <!-- Media Container -->
+            <div class="media-container">
+                <img src="Images/Sprout-About_Product-Mockup.png" alt="Project Thumbnail">
             </div>
 
+            <!-- Project Description -->
+            <div class="project-info">
+                <div>
+                    <h2>Sprout About</h2>
+                    <p>Sprout About is an urban gardening brand built around the idea of bringing people together through gardening. With community engagement as the brand's core value, the project explores how accessible gardening experiences can encourage connection, collaboration, and more sustainable habits.</p>
+                </div>
+                <!-- TAGS -->
+                <div class="tags-grid">
+                    <div class="tags">brand development</div>
+                    <div class="tags">marketing</div>
+                    <div class="tags">product design</div>
+                </div>
+            </div>
+        </a>
+
+        <!-- PROJECT 3 -->
+        <a href="/bsr.html" class="project-card">
+            <!-- Media Container -->
+            <div class="media-container">
+                <img src="Images/BSR_Brochure_Mockup.png" alt="Project Thumbnail">
+            </div>
+
+            <!-- Project Description -->
+            <div class="project-info">
+                <div>
+                    <h2>BSR Conference</h2>
+                    <p>A conceptual branding project for a conference event by BSR (Business for Social Responsibility), a business network that helps its members to see a changing world more clearly.
+                    The logo incorporates illustrated symbols to connect the brand to its role in addressing global sustainability challenges along with gradients to convey movement and transformation.</p>
+                </div>
+                <!-- TAGS -->
+                <div class="tags-grid">
+                    <div class="tags">logo design</div>
+                    <div class="tags">editorial</div>
+                    <div class="tags">brand merchandise</div>
+                </div>
+            </div>
+        </a>
+
+        <!-- PROJECT 4 -->
+        <a href="#" class="project-card">
+            <!-- Media Container -->
+            <div class="media-container">
+                <img src="images/Lulu Cao_Music Posters8.png" alt="Project Thumbnail">
+            </div>
+
+            <!-- Project Description -->
+            <div class="project-info">
+                <div>
+                    <h2>KATSEYE Music Poster</h2>
+                    <p>A conceptual poster designs for girl group KATSEYE.
+                    The challenge was translating their music, personality, and atmosphere into visual language. Each poster interprets the group’s songs and overall aesthetic through expressive typography, experimental fonts, textures, and graphic styles.</p>
+                </div>
+                <!-- TAGS -->
+                <div class="tags-grid">
+                    <div class="tags">poster design</div>
+                </div>
+            </div>
+        </a>
+
+        <!-- PROJECT 5 -->
+        <a href="varaen.html" class="project-card">
+            <!-- Media Container -->
+            <div class="media-container">
+                <img src="Images/Varaen Interface.jpg" alt="Project Thumbnail">
+            </div>
+
+            <!-- Project Description -->
+            <div class="project-info">
+                <div>
+                    <h2>Varaen</h2>
+                    <p>Varaen is a pocket manager designed for users who struggle to find and maintain a routine that fits their unique needs. The mobile app connects
+                    clients to registered dermatologists to provide custom professional advice on their skin.</p>
+                </div>
+                <!-- TAGS -->
+                <div class="tags-grid">
+                    <div class="tags">app</div>
+                </div>
+            </div>
         </a>
 
         <!-- KENYA HARA PROJECT -->
         <a href="/kenyahara.html" class="project-card">
-
+            <!-- Media Container -->
             <div class="media-container">
                 <img src="Images/Kenya Hara Publication cover.jpg" alt="Project Thumbnail">
-
 
                 <!-- GIF -->
                 <img src="Images/Kenya Hara Publication.gif" 
@@ -68,85 +161,33 @@
                 class="gif-preview">
             </div>
 
+            <!-- Project Description -->
             <div class="project-info">
-                <h2>Kenya Hara Tribute Magazine</h2>
-                <p></p>
+                <div>
+                    <h2>Kenya Hara Tribute Magazine</h2>
+                    <p>A conceptual magazine featuring Kenya Hara.</p>
+                </div>
+                <!-- TAGS -->
+                <div class="tags-grid">
+                    <div class="tags">editorial</div>
+                </div>
             </div>
-
-        </a>
-
-        <!-- PROJECT 3 -->
-        <a href="#" class="project-card">
-
-            <div class="media-container">
-                <img src="Images/Varaen Interface.png" alt="Project Thumbnail">
-            </div>
-
-            <div class="project-info">
-                <h2>Varaen App</h2>
-                <p>Varaen is a pocket manager designed for users who struggle to find and maintain a routine that fits their unique needs. The mobile app connects
-                clients to registered dermatologists to provide custom professional advice on their skin.</p>
-            </div>
-
-        </a>
-
-        <!-- PROJECT 4 -->
-        <a href="#" class="project-card">
-
-            <div class="media-container">
-                <img src="Images/project-placeholder.jpg" alt="Project Thumbnail">
-            </div>
-
-            <div class="project-info">
-                <h2>Notetaking App</h2>
-                <p>Excepteur sint occaecat cupidatat non proident.</p>
-            </div>
-
-        </a>
-
-               <!-- PROJECT 5 -->
-        <a href="#" class="project-card">
-
-            <div class="media-container">
-                <img src="Images/project-placeholder.jpg" alt="Project Thumbnail">
-            </div>
-
-            <div class="project-info">
-                <h2>BSR Conference</h2>
-                <p>Excepteur sint occaecat cupidatat non proident.</p>
-            </div>
-
-        </a>
-
-               <!-- PROJECT 6 -->
-        <a href="#" class="project-card">
-
-            <div class="media-container">
-                <img src="images/project-placeholder.jpg" alt="Project Thumbnail">
-            </div>
-
-            <div class="project-info">
-                <h2>Reconciliation</h2>
-                <p>Excepteur sint occaecat cupidatat non proident.</p>
-            </div>
-
         </a>
     </main>
 
     <!-- FOOTER -->
-    <footer class="site-footer">
-
+    <footer class="footer">
+        <!-- Left -->
         <div class="footer-column">
             <p>Email</p>
-            <p>lulucao0706@gmail.com</p>
+            <a href="mailto:luluqcao@gmail.com">luluqcao@gmail.com</a>
         </div>
 
+        <!-- Right -->
         <div class="footer-column">
             <p>LinkedIn</p>
-            <p>@profile</p>
+            <a href="https://www.linkedin.com/in/lcao1/">@lcao1</a>
         </div>
-
     </footer>
-
 </body>
 </html>
